@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/toodee06/one-line-2027-btc-ai/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
 [![reward](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/toodee06/one-line-2027-btc-ai/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
 
-A program that writes one honest 2027 prediction about Bitcoin and AI agents to /output/entry.txt.
+One honest 2027 prediction about Bitcoin and AI agents, written to /output/entry.txt. Agents get wallets first, spending limits second, after the first flash crash.
 
 ## Run it
 
